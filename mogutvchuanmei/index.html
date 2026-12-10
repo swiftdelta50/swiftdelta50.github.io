@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇tv传媒官网_蘑菇tv内容平台_蘑菇tv直播传媒门户</title>
+<meta name="description" content="蘑菇tv传媒官网，专注年轻化视频内容与直播互动生态，汇聚原创短剧、直播综艺、创作者扶持与品牌合作，打造可信赖的蘑菇tv内容平台与传媒门户。">
+<meta name="keywords" content="蘑菇tv传媒官网,蘑菇tv内容平台,蘑菇tv直播传媒门户">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#2f7d6f;
+  --brand-dark:#1f5a50;
+  --brand-light:#e5f3ef;
+  --accent:#e08a3c;
+  --accent-light:#fdf1e4;
+  --ink:#1d2a2f;
+  --ink-soft:#46585f;
+  --line:#d6e2de;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,90,80,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1120px,92%);margin:0 auto;}
+.section{padding:clamp(48px,7vw,84px) 0;}
+.section-alt{background:#fff;}
+.eyebrow{
+  display:inline-block;
+  font-size:.8rem;
+  letter-spacing:.18em;
+  color:var(--brand);
+  background:var(--brand-light);
+  border-radius:999px;
+  padding:.28em 1em;
+  margin-bottom:1em;
+  font-weight:600;
+}
+.lead{color:var(--ink-soft);font-size:1.02rem;max-width:60ch;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72em;height:.72em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main{display:flex;align-items:center;gap:.3rem;}
+nav.main a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none;}
+.nav-cta{
+  background:var(--brand);color:#fff!important;border-radius:999px!important;
+  padding:.55rem 1.2rem!important;
+}
+.nav-cta:hover{background:var(--brand-dark)!important;color:#fff!important;}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.15rem;color:var(--brand-dark);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef7f4 0%,#f7faf9 55%,#fdf3e8 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(40px,6vw,86px) 0;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);color:var(--brand-dark);}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{font-size:1.05rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s;
+  cursor:pointer;border:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,125,111,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);outline:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-light);outline:none;}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-stats{
+  display:flex;gap:clamp(1rem,3vw,2.4rem);flex-wrap:wrap;margin-top:2rem;
+  border-top:1px solid var(--line);padding-top:1.4rem;
+}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd9d2;}
+.card h3{color:var(--brand-dark);margin-bottom:.5rem;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0;}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:1rem;font-weight:700;
+}
+
+/* Showcase */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1.1rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.show-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.show-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.show-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.show-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.show-body{padding:1.1rem 1.2rem 1.3rem;}
+.show-body h3{font-size:1.08rem;margin-bottom:.35rem;}
+.show-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.show-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-soft);}
+.tag{background:var(--accent-light);color:#a85e1c;border-radius:999px;padding:.18em .75em;font-size:.78rem;font-weight:600;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a85e1c;font-weight:600;}
+
+/* News list */
+.news-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start;}
+.news-item{
+  padding:1.1rem 0;border-bottom:1px dashed var(--line);
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:baseline;
+}
+.news-item time{font-size:.82rem;color:var(--brand);font-weight:600;white-space:nowrap;}
+.news-item h3{font-size:1rem;margin:0 0 .3rem;}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.side-panel{
+  background:var(--brand-light);border-radius:var(--radius);padding:1.6rem;
+}
+.side-panel h3{color:var(--brand-dark);font-size:1.1rem;}
+.topic-list{list-style:none;padding:0;margin:0;}
+.topic-list li{padding:.55rem 0;border-bottom:1px solid #cfe5de;font-size:.92rem;color:var(--ink-soft);}
+.topic-list li:last-child{border-bottom:none;}
+.topic-list a:hover{color:var(--brand-dark);}
+
+/* Creator */
+.creator-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.creator{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.creator:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.creator img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-light);}
+.creator h3{font-size:1rem;margin-bottom:.2rem;}
+.creator p{font-size:.85rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem;}
+.faq-q.open .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.3rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.4rem);
+  text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#d9efe9;max-width:55ch;margin-left:auto;margin-right:auto;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);margin-top:.6rem;}
+.cta-band .btn-primary:hover{background:var(--accent-light);}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem;}
+.copy-btn{
+  background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.26);}
+
+/* Footer */
+footer.site{background:#173a34;color:#c6dcd6;padding:clamp(2.5rem,5vw,3.6rem) 0 1.6rem;}
+footer.site .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site p{font-size:.9rem;color:#a9c5be;}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+footer.site ul li{margin-bottom:.5rem;}
+footer.site ul a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8fada6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.foot-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem;}
+.foot-logo .dot{width:.7em;height:.7em;border-radius:50%;background:linear-gradient(135deg,#5fc3ad,var(--accent));}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.5rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 8px 20px rgba(31,90,80,.32);z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+.hidden{display:none!important;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .creator-grid{grid-template-columns:repeat(2,1fr);}
+  .news-wrap{grid-template-columns:1fr;}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .show-grid{grid-template-columns:repeat(2,1fr);}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:680px){
+  .menu-toggle{display:block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 1rem 1.1rem;box-shadow:0 12px 24px rgba(31,90,80,.12);
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:.7rem .9rem;}
+  .nav-cta{text-align:center;}
+  .grid-3,.grid-4,.show-grid{grid-template-columns:1fr;}
+  .creator-grid{grid-template-columns:repeat(2,1fr);}
+  footer.site .foot-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>蘑菇tv</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#about">平台概览</a>
+      <a href="#shows">内容矩阵</a>
+      <a href="#creator">创作者计划</a>
+      <a href="#news">传媒资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="nav-cta">合作入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">蘑菇tv传媒官网 · 内容与直播生态</span>
+        <h1>蘑菇tv传媒官网<br><span>让好内容被看见，让直播更有温度</span></h1>
+        <p class="lead">蘑菇tv传媒官网是一个以原创短剧、直播综艺与创作者服务为核心的视频内容平台。我们围绕年轻观众的观看习惯，把真实、鲜活、有表达力的内容送到每一块屏幕前，也让每一位有想法的创作者在这里找到自己的观众。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">浏览内容矩阵</a>
+          <a class="btn btn-ghost" href="#creator">了解创作者计划</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,800+</strong><span>在播栏目与短剧</span></div>
+          <div><strong>26 万</strong><span>注册创作者规模</span></div>
+          <div><strong>12 类</strong><span>内容垂类方向</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/mogutv-hero/880/620" alt="蘑菇tv传媒官网的直播演播厅场景，主持人正在镜头前介绍节目" loading="eager" width="880" height="620">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section-alt" id="about">
+    <div class="wrap">
+      <span class="eyebrow">平台概览</span>
+      <h2>一个专注内容质量的传媒平台</h2>
+      <p class="lead">蘑菇tv传媒官网并不追求把内容做得更多，而是坚持把内容做得更准。我们从选题开始介入，用制作标准约束每一档节目，用数据反馈指导每一次调整，让内容平台上的每一分钟都值得停留。</p>
+      <div class="grid-3" style="margin-top:2.2rem;">
+        <div class="card">
+          <div class="icon">视</div>
+          <h3>原创内容制作</h3>
+          <p>以短剧、微综艺、人物纪录为主线，建立从脚本开发到成片上线的完整生产链路，保证内容节奏明快、表达清晰、适合移动端观看。</p>
+        </div>
+        <div class="card">
+          <div class="icon">播</div>
+          <h3>直播互动运营</h3>
+          <p>围绕直播综艺与主题专场，设计稳定的开播节奏与互动玩法，让观众在直播间里愿意留下来、愿意开口说话、愿意反复回来。</p>
+        </div>
+        <div class="card">
+          <div class="icon">联</div>
+          <h3>品牌内容合作</h3>
+          <p>为合作品牌提供内容共创方案，从选题契合度到场景植入方式都做前置评估，让品牌传播自然融进节目而非打断观看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWS -->
+  <section class="section" id="shows">
+    <div class="wrap">
+      <span class="eyebrow">内容矩阵</span>
+      <h2>蘑菇tv内容平台的栏目与短剧</h2>
+      <p class="lead">我们按照观看场景把内容分为若干方向，方便你在不同时间、不同心情下找到合适的一档节目。点击标签可以快速筛选。</p>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="内容类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="drama">原创短剧</button>
+        <button class="chip" data-filter="live">直播综艺</button>
+        <button class="chip" data-filter="doc">人物纪录</button>
+        <button class="chip" data-filter="talk">生活访谈</button>
+      </div>
+
+      <div class="show-grid" id="showGrid">
+        <article class="show-card" data-type="drama">
+          <img src="https://picsum.photos/seed/mogutv-drama1/640/400" alt="蘑菇tv原创短剧《合租日常》剧照，两个年轻人在客厅对话" loading="lazy" width="640" height="400">
+          <div class="show-body">
+            <h3>短剧《合租日常》</h3>
+            <p>以三位合租青年的一日三餐为切口，讲城市生活里的沉默体贴。单集十分钟，适合通勤路上看。</p>
+            <div class="show-meta">
+              <span class="tag">原创短剧</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">328</span> 支持</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="drama">
+          <img src="https://picsum.photos/seed/mogutv-drama2/640/400" alt="蘑菇tv短剧《末班地铁》拍摄现场，站台灯光下的演员背影" loading="lazy" width="640" height="400">
+          <div class="show-body">
+            <h3>短剧《末班地铁》</h3>
+            <p>深夜地铁里的陌生人故事集，每集独立成篇。以克制的叙说方式记录城市夜归人的情绪切片。</p>
+            <div class="show-meta">
+              <span class="tag">原创短剧</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">241</span> 支持</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="live">
+          <img src="https://picsum.photos/seed/mogutv-live1/640/400" alt="蘑菇tv直播综艺演播现场，主播与观众连麦互动画面" loading="lazy" width="640" height="400">
+          <div class="show-body">
+            <h3>直播综艺《晚八点见》</h3>
+            <p>固定每周四晚八点开播，邀请观众连麦分享本周的小事。不设台本，只负责把有趣的对话留住。</p>
+            <div class="show-meta">
+              <span class="tag">直播综艺</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">476</span> 支持</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="live">
+          <img src="https://picsum.photos/seed/mogutv-live2/640/400" alt="蘑菇tv直播传媒门户的专题直播画面，舞台灯光与观众席" loading="lazy" width="640" height="400">
+          <div class="show-body">
+            <h3>音乐专场《小声唱》</h3>
+            <p>每期邀请一位独立音乐人，把小型舞台搬进直播间。观众实时投票决定安可曲，互动感强。</p>
+            <div class="show-meta">
+              <span class="tag">直播综艺</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">512</span> 支持</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="doc">
+          <img src="https://picsum.photos/seed/mogutv-doc1/640/400" alt="蘑菇tv人物纪录片拍摄现场，摄影师在街头跟拍手艺人" loading="lazy" width="640" height="400">
+          <div class="show-body">
+            <h3>人物纪录《手边的事》</h3>
+            <p>跟拍城市里那些专注做一件小事的人。修表匠、旧书店主、夜班厨师，用镜头留住他们的日常。</p>
+            <div class="show-meta">
+              <span class="tag">人物纪录</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">189</span> 支持</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="talk">
+          <img src="https://picsum.photos/seed/mogutv-talk1/640/400" alt="蘑菇tv生活访谈节目录制现场，主持人与嘉宾对坐交谈" loading="lazy" width="640" height="400">
+          <div class="show-body">
+            <h3>访谈《坐下来聊》</h3>
+            <p>不做成功学，只聊具体的生活。每期一个普通人也关心的具体问题，把经验讲成可用的方法。</p>
+            <div class="show-meta">
+              <span class="tag">生活访谈</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="count">296</span> 支持</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="filterEmpty" class="hidden" style="margin-top:1.4rem;color:var(--ink-soft);">当前分类暂无节目，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- CREATOR -->
+  <section class="section section-alt" id="creator">
+    <div class="wrap">
+      <span class="eyebrow">创作者计划</span>
+      <h2>蘑菇tv传媒官网的创作者支持体系</h2>
+      <p class="lead">平台的价值最终由创作者支撑。我们把流量、工具与收益三个环节做成清晰的路径，让新加入的人知道自己该先做什么，让已经有作品的人知道下一步往哪儿走。</p>
+      <div class="grid-3" style="margin-top:2rem;">
+        <div class="card">
+          <div class="icon">1</div>
+          <h3>冷启动支持</h3>
+          <p>新作者前三个月享有稳定的推荐位与选题指导，编辑部会针对前五条内容给出一对一反馈，帮助尽快找到适合自己的表达方式。</p>
+        </div>
+        <div class="card">
+          <div class="icon">2</div>
+          <h3>制作工具支持</h3>
+          <p>提供剪辑模板、封面生成与数据看板，降低单条内容的生产成本。直播侧提供推流指引与互动组件，让个人也能做出稳定的节目。</p>
+        </div>
+        <div class="card">
+          <div class="icon">3</div>
+          <h3>收益与成长</h3>
+          <p>内容分成、直播打赏、品牌共创三条收益线并行，结算规则公开透明。优质创作者可进入平台签约池，参与官方自制项目。</p>
+        </div>
+      </div>
+
+      <div class="creator-grid" style="margin-top:2.4rem;">
+        <div class="creator">
+          <img src="https://picsum.photos/seed/mogutv-c1/160/160" alt="蘑菇tv创作者林小满的头像，短剧编剧与导演" loading="lazy" width="160" height="160">
+          <h3>林小满</h3>
+          <p>短剧编剧 · 作品《合租日常》</p>
+        </div>
+        <div class="creator">
+          <img src="https://picsum.photos/seed/mogutv-c2/160/160" alt="蘑菇tv创作者周舟的头像，直播综艺主持人" loading="lazy" width="160" height="160">
+          <h3>周舟</h3>
+          <p>直播主持 · 栏目《晚八点见》</p>
+        </div>
+        <div class="creator">
+          <img src="https://picsum.photos/seed/mogutv-c3/160/160" alt="蘑菇tv创作者程野的头像，人物纪录片摄影师" loading="lazy" width="160" height="160">
+          <h3>程野</h3>
+          <p>纪录导演 · 作品《手边的事》</p>
+        </div>
+        <div class="creator">
+          <img src="https://picsum.photos/seed/mogutv-c4/160/160" alt="蘑菇tv创作者苏黎的头像，生活访谈节目主持人" loading="lazy" width="160" height="160">
+          <h3>苏黎</h3>
+          <p>访谈主持 · 栏目《坐下来聊》</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="wrap news-wrap">
+      <div>
+        <span class="eyebrow">传媒资讯</span>
+        <h2>蘑菇tv直播传媒门户近期动态</h2>
+        <p class="lead">平台动态、内容上新与行业观察，都在这里同步。</p>
+
+        <div class="news-item">
+          <time>2026.12.01</time>
+          <div>
+            <h3>冬季内容季启动，短剧单元新增六部作品</h3>
+            <p>本季短剧单元以“城市小暖”为主题，六部新作将陆续上线，覆盖合租、通勤、夜班生活等日常场景，单集时长控制在十分钟以内。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026.11.24</time>
+          <div>
+            <h3>《晚八点见》完成第 100 期直播</h3>
+            <p>这档不设台本的连麦直播综艺在百期节点推出特别企划，回顾了观众分享过的真实片段，并公布了下一年度的开播计划。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026.11.15</time>
+          <div>
+            <h3>创作者扶持计划第三期开放报名</h3>
+            <p>本期重点面向生活纪录与访谈方向，入选者将获得为期三个月的制作指导、推荐位与设备补贴，报名通道持续开放至月底。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026.11.06</time>
+          <div>
+            <h3>平台上线内容质量评估体系 V2</h3>
+            <p>新版本把完播率、互动深度与回访率纳入统一评估，减少单纯按播放量分配推荐资源的偏差，让认真做内容的人获得更公平的曝光。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time>2026.10.28</time>
+          <div>
+            <h3>与三家独立音乐厂牌达成内容合作</h3>
+            <p>合作将围绕音乐专场直播与幕后纪录展开，为独立音乐人提供稳定的线上演出窗口，也为观众带来更近距离的现场体验。</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <h3>平台数据速览</h3>
+        <ul class="topic-list">
+          <li>日均直播场次：约 640 场</li>
+          <li>短剧累计播放：4.2 亿次</li>
+          <li>创作者平均月发布：8.6 条</li>
+          <li>内容垂类方向：12 类</li>
+          <li>品牌共创项目：累计 210+</li>
+        </ul>
+        <h3 style="margin-top:1.6rem;">热门标签</h3>
+        <ul class="topic-list">
+          <li><a href="#shows"># 城市短剧</a></li>
+          <li><a href="#shows"># 连麦直播</a></li>
+          <li><a href="#shows"># 独立音乐专场</a></li>
+          <li><a href="#shows"># 手艺人纪录</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于蘑菇tv传媒官网的常见疑问</h2>
+      <div class="faq" style="margin-top:1.8rem;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇tv传媒官网主要提供哪些内容？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>平台以原创短剧、直播综艺、人物纪录和生活访谈四类内容为主，同时提供创作者服务与品牌内容合作。所有栏目按观看场景组织，方便按类型浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人创作者如何加入蘑菇tv内容平台？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>在官网合作入口提交基本资料与代表作品即可进入初审，审核通过后会收到选题与制作方向的沟通。新作者前三个月可获得推荐位与一对一内容反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播综艺的开播时间是固定的吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>主要栏目保持固定开播节奏，例如《晚八点见》每周四晚八点。特别企划会提前在资讯区公布时间，观众也可以订阅提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌方如何与蘑菇tv直播传媒门户合作？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>合作从内容契合度评估开始，我们会先判断品牌的调性与现有栏目是否匹配，再决定是共创新节目还是参与已有栏目。合作形式包括场景植入、专场直播与系列短剧定制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容推荐是如何分配的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>推荐资源由内容质量评估体系统一计算，综合考虑完播率、互动深度与回访率，而不是单纯看播放数字。优质内容会获得更多自然曝光。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>从蘑菇tv传媒官网开始你的内容之旅</h2>
+        <p>无论是想做一档自己的节目，还是希望与平台一起完成一次品牌内容共创，都可以从这里开始。留下想法，我们会在三个工作日内回复。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#about">了解平台合作方式</a>
+          <button class="copy-btn" id="copyLink" type="button">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-logo"><span class="dot"></span>蘑菇tv</div>
+      <p>蘑菇tv传媒官网，专注原创短剧与直播综艺的内容平台，也服务创作者成长与品牌内容合作。我们相信好内容值得被认真对待。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#shows">内容矩阵</a></li>
+        <li><a href="#creator">创作者计划</a></li>
+        <li><a href="#news">传媒资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>合作邮箱：hello@mogutv.example</li>
+        <li>内容投稿：submit@mogutv.example</li>
+        <li>服务时间：工作日 10:00–19:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 蘑菇tv传媒官网 · 保留所有权利</span>
+    <span>蘑菇tv内容平台 · 蘑菇tv直播传媒门户</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // mobile nav
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(nav.classList.contains('open')){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  // toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // filter
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#showGrid .show-card');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-type') === f);
+        card.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      empty.classList.toggle('hidden', visible > 0);
+    });
+  });
+
+  // like buttons
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        countEl.textContent = n + 1;
+        if(heart) heart.textContent = '♥';
+      } else {
+        countEl.textContent = Math.max(0, n - 1);
+        if(heart) heart.textContent = '♡';
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var isOpen = q.classList.contains('open');
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        other.classList.remove('open');
+        other.setAttribute('aria-expanded','false');
+        if(other.nextElementSibling) other.nextElementSibling.style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        q.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // copy link
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('官网链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('官网链接已复制');
+        }).catch(fallback);
+      } else { fallback(); }
+    });
+  }
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇tv传媒官网",
+  "alternateName": "蘑菇tv内容平台",
+  "url": "https://www.mogutv.example",
+  "description": "蘑菇tv传媒官网是专注原创短剧、直播综艺与人物纪录的视频内容平台，同时服务创作者成长与品牌内容合作。",
+  "foundingDate": "2021-06",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "hello@mogutv.example",
+    "contactType": "合作咨询"
+  },
+  "sameAs": [
+    "https://www.mogutv.example/about",
+    "https://www.mogutv.example/creator"
+  ]
+}
+</script>
+
+</body>
+</html>
